@@ -1,0 +1,267 @@
+{%- style -%}
+  /* Variables de sección Winter '25 */
+  #shopify-section-{{ section.id }} {
+    --bg-main: {{ section.settings.background_color }};
+    --bg-gradient: {{ section.settings.background_gradient }};
+    --text-title: {{ section.settings.title_color }};
+    --text-subtitle: {{ section.settings.subtitle_color }};
+    --pt: {{ section.settings.padding_top }}px;
+    --pb: {{ section.settings.padding_bottom }}px;
+    --icon-size: {{ section.settings.icon_size }}px;
+    --icon-size-mobile: {{ section.settings.icon_size_mobile }}px;
+  }
+
+  .trust-bar-wrapper {
+    background: var(--bg-gradient, var(--bg-main));
+    padding: var(--pt) 0 var(--pb) 0;
+    overflow: hidden;
+  }
+
+  .trust-bar-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: {{ section.settings.container_width }}px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .trust-item {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .trust-item:hover {
+    transform: translateY(-5px);
+  }
+
+  .trust-media {
+    width: var(--icon-size);
+    height: var(--icon-size);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .trust-media img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .trust-emoji {
+    font-size: calc(var(--icon-size) * 0.7);
+    line-height: 1;
+  }
+
+  .trust-content h3 {
+    margin: 0;
+    font-size: {{ section.settings.title_size }}px;
+    color: var(--text-title);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .trust-content p {
+    margin: 4px 0 0;
+    font-size: {{ section.settings.subtitle_size }}px;
+    color: var(--text-subtitle);
+    font-weight: 600;
+  }
+
+  @media screen and (max-width: 749px) {
+    .trust-bar-grid { gap: 20px; }
+    .trust-item { min-width: 40%; }
+    .trust-media { 
+      width: var(--icon-size-mobile);
+      height: var(--icon-size-mobile);
+    }
+    .trust-emoji { font-size: calc(var(--icon-size-mobile) * 0.7); }
+    .trust-content h3 { font-size: calc({{ section.settings.title_size }}px * 0.85); }
+  }
+{%- endstyle -%}
+
+
+
+<div class="trust-bar-wrapper" role="region" aria-label="Beneficios de la tienda">
+  <div class="trust-bar-grid">
+    {%- for block in section.blocks -%}
+      <div class="trust-item" {{ block.shopify_attributes }}>
+        <div class="trust-media">
+          {%- if block.settings.image != blank -%}
+            {{ block.settings.image | image_url: width: 300 | image_tag: 
+              loading: 'lazy', 
+              widths: '100, 200, 300',
+              alt: block.settings.title 
+            }}
+          {%- elsif block.settings.emoji != blank -%}
+            <span class="trust-emoji" role="img" aria-label="{{ block.settings.title }}">
+              {{ block.settings.emoji }}
+            </span>
+          {%- endif -%}
+        </div>
+        <div class="trust-content">
+          <h3>{{ block.settings.title | escape }}</h3>
+          <p>{{ block.settings.subtitle | escape }}</p>
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Barra de Confianza 2025",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "Colores y Fondo"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Color de fondo sólido",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Fondo Gradiente",
+      "info": "Si se selecciona, reemplaza al color sólido."
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color de Títulos",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Color de Subtítulos",
+      "default": "#e91e63"
+    },
+    {
+      "type": "header",
+      "content": "Dimensiones"
+    },
+    {
+      "type": "range",
+      "id": "icon_size",
+      "min": 60,
+      "max": 180,
+      "step": 10,
+      "unit": "px",
+      "label": "Icono (Desktop)",
+      "default": 120
+    },
+    {
+      "type": "range",
+      "id": "icon_size_mobile",
+      "min": 40,
+      "max": 120,
+      "step": 5,
+      "unit": "px",
+      "label": "Icono (Móvil)",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 16,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño Títulos",
+      "default": 22
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño Subtítulos",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Espacio Superior",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Espacio Inferior",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "info_block",
+      "name": "Beneficio",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Imagen/Icono 3D",
+          "info": "Usa PNG transparente para mejor resultado."
+        },
+        {
+          "type": "text",
+          "id": "emoji",
+          "label": "Emoji Alternativo",
+          "info": "Se muestra si no hay imagen seleccionada.",
+          "default": "🎁"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título",
+          "default": "GRATIS"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Descripción",
+          "default": "Envíos apartir de $500"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trust Bar Vyruz 2025",
+      "blocks": [
+        { "type": "info_block", "settings": { "title": "GRATIS", "subtitle": "Envíos apartir de $500", "emoji": "🚚" } },
+        { "type": "info_block", "settings": { "title": "RECIBE DE 2-5", "subtitle": "Días hábiles en todo el país", "emoji": "📅" } },
+        { "type": "info_block", "settings": { "title": "MAYOREO", "subtitle": "9% De descuento extra", "emoji": "🛒" } },
+        { "type": "info_block", "settings": { "title": "PAGO", "subtitle": "Tarjeta o transferencia", "emoji": "💳" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

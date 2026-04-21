@@ -1,0 +1,610 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "video_8EdBDG": {
+      "type": "video",
+      "disabled": true,
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "Pokémon 30th Anniversary",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "video": "shopify://files/videos/YTDown.com_YouTube_Pokemon-30th-Anniversary-Special-Movie_Media_vYsxq0zstOs_002_720p.mp4",
+        "video_url": "",
+        "cover_image": "shopify://shop_images/Pokemon-1-1024x576-removebg-preview.png",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "slideshow_UqqMtX": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_6fDjLh": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/artereyesd_d813d909-4d2e-471e-8a4d-38a65bb4ca7d.jpg",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "DESCUENTO DEL 15%",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "slide_EiUC68": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/02.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Nuevas Sorpresas",
+            "link": "shopify://collections/nuevas-sorpresas",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "slide_aPiwVG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/BANNER03.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Elige en cuantas quincenas quieres pagar",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "slide_tg8LWB": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/IMG_4512.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "¡Actúa antes que el Equipo Rocket lo tome todo!",
+            "link": "shopify://collections/pokemon-tcg",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "top-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_RRhHmK": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/doom.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "¡Proximamente!",
+            "link": "shopify://products/marvel-legends-series-doctor-doom-casco-premium",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "block_order": [
+        "slide_6fDjLh",
+        "slide_EiUC68",
+        "slide_aPiwVG",
+        "slide_tg8LWB",
+        "slide_RRhHmK"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": ""
+      }
+    },
+    "rich_text_fcQq4H": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_NGKPYW": {
+          "type": "heading",
+          "settings": {
+            "heading": "POKÉMON TCG Y FIGURAS ORIGINALES QUE ELEVAN TU PASIÓN",
+            "heading_size": "h2"
+          }
+        },
+        "text_wpN96G": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explora el universo de las cartas y descubre figuras de acción seleccionadas para verdaderos fans. Entra, encuentra esa pieza definitiva y deja que tu vitrina cuente la historia.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NGKPYW",
+        "text_wpN96G"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".vyruz-hero-title--impact {font-family: \"Bangers\", \"Anton\", sans-serif; font-size: clamp(40px, 5vw, 64px); line-height: 1.05; letter-spacing: 2px; text-transform: uppercase; /* Texto base */ color: #e6f1ff; /* Borde más limpio */ -webkit-text-stroke: 1px #020617; /* Glow eléctrico controlado */ text-shadow: 0 0 6px rgba(0, 207, 255, 0.6), 0 0 12px rgba(0, 207, 255, 0.4), 2px 2px 0 #020617; transform: skew(-2deg);}",
+        "#vyruz-subtitle {font-family: \"Anton\", sans-serif; font-size: clamp(15px, 2vw, 18px); letter-spacing: 1px; color: #cbd5f5; margin-top: 10px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "marquee_section_pxbetN": {
+      "type": "marquee-section",
+      "settings": {
+        "image_1": "shopify://shop_images/0025.png",
+        "marquee_text": "🎉Pokémon 30th Anniversary🎉",
+        "image_2": "shopify://shop_images/0150.png",
+        "marquee_text_2": "🔥 Pokémon 30th Anniversary 🔥",
+        "image_3": "shopify://shop_images/0658.png",
+        "marquee_text_3": "🎉Pokémon 30 Aniversario🎉",
+        "image_4": "shopify://shop_images/0094.png",
+        "bg_color": "#f8f8f8",
+        "text_color": "#000000",
+        "speed": 20,
+        "font_size": 22
+      }
+    },
+    "featured_collection_KmryAC": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".title {font-family: \"Big Shoulders\", sans-serif; font-weight: 600; letter-spacing: 0.2rem;}"
+      ],
+      "settings": {
+        "collection": "pokemon-tcg",
+        "products_to_show": 10,
+        "title": "Pokémon TCG",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": true,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_dGcDKN": {
+      "type": "featured-product",
+      "blocks": {
+        "judge_me_reviews_preview_badge_homepage_Fz3nRr": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge_homepage/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "product": "{{ section.settings.product }}"
+          }
+        },
+        "title_hHfKix": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_7gW9tN": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_d6pkUD": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons_awab8G": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_B6XmkT": {
+          "type": "share",
+          "settings": {
+            "share_label": "Compartir"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_homepage_Fz3nRr",
+        "title_hHfKix",
+        "price_7gW9tN",
+        "variant_picker_d6pkUD",
+        "buy_buttons_awab8G",
+        "share_B6XmkT"
+      ],
+      "settings": {
+        "product": "pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary",
+        "color_scheme": "scheme-5",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_T64BXH": {
+      "type": "video",
+      "disabled": true,
+      "settings": {
+        "heading": "Pokémon Scarlet & Violet \"Black Bolt & White Flare\"",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "video": "shopify://files/videos/Pokémon-TCG_-Scarlet-_-Violet—Black-Bolt-_-White-Flare-_-Available-Now.webm",
+        "video_url": "",
+        "description": "Pokémon Scarlet & Violet \"Journey Together\"",
+        "full_width": false,
+        "color_scheme": "scheme-9b48b6ff-669a-40a2-a976-f671f1148aa9",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_GDYDAG": {
+      "type": "featured-product",
+      "blocks": {
+        "judge_me_reviews_preview_badge_homepage_TTPpqT": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge_homepage/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "product": ""
+          }
+        },
+        "title_EMbxqX": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_CfrtRX": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_tUiJLi": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons_nxixwm": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_aQeMai": {
+          "type": "share",
+          "settings": {
+            "share_label": "Compartir"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_homepage_TTPpqT",
+        "title_EMbxqX",
+        "price_CfrtRX",
+        "variant_picker_tUiJLi",
+        "buy_buttons_nxixwm",
+        "share_aQeMai"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "marvel-legends-series-doctor-doom-casco-premium",
+        "color_scheme": "scheme-5",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_9VMPkD": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".title {font-family: \"Big Shoulders\", sans-serif; font-weight: 600; letter-spacing: 0.2rem;}"
+      ],
+      "settings": {
+        "collection": "nuevas-sorpresas",
+        "products_to_show": 10,
+        "title": "Nuevas Sorpresas",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": true,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_CHCHjd": {
+      "type": "featured-product",
+      "blocks": {
+        "judge_me_reviews_preview_badge_homepage_jHYPD4": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge_homepage/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "product": ""
+          }
+        },
+        "title_kNQ3px": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_ahecA4": {
+          "type": "price",
+          "settings": {}
+        },
+        "buy_buttons_iybUr7": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "share_AV3FQ8": {
+          "type": "share",
+          "settings": {
+            "share_label": "Compartir"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_homepage_jHYPD4",
+        "title_kNQ3px",
+        "price_ahecA4",
+        "buy_buttons_iybUr7",
+        "share_AV3FQ8"
+      ],
+      "settings": {
+        "product": "marvel-legends-vintage-series-dr-doom",
+        "color_scheme": "scheme-5",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_PTFP78": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".title {font-family: \"Big Shoulders\", sans-serif; font-weight: 600; letter-spacing: 0.2rem;}"
+      ],
+      "settings": {
+        "collection": "secret-sales",
+        "products_to_show": 7,
+        "title": "¡Secret Sales!",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 5,
+        "enable_desktop_slider": true,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_pdjeNk": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_QNVhQf": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pokemon"
+          }
+        },
+        "featured_collection_na6Ag6": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "marvel"
+          }
+        },
+        "featured_collection_6PyXeT": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "star-wars"
+          }
+        },
+        "featured_collection_qWjVBz": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "funko"
+          }
+        },
+        "featured_collection_EDmHaz": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "super7"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_QNVhQf",
+        "featured_collection_na6Ag6",
+        "featured_collection_6PyXeT",
+        "featured_collection_qWjVBz",
+        "featured_collection_EDmHaz"
+      ],
+      "custom_css": [
+        ".card__heading {font-family: \"Bangers\", cursive; font-weight: 400; letter-spacing: 0.2rem;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 5,
+        "color_scheme": "scheme-2",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "17765442791fd64c58": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_testimonials_carousel_GGzUrE": {
+          "type": "shopify://apps/judge-me-reviews/blocks/testimonials_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "show_sample_reviews": true,
+            "reviews_selection": "product_reviews",
+            "products": [],
+            "star_rating": "3_to_5_star",
+            "max_reviews": 6,
+            "quote_marks_size": "small",
+            "product_name_text_size": "small",
+            "verified_badge_style": "icon",
+            "card_height": "medium",
+            "text_size": "small",
+            "stars_size": "small",
+            "arrows_position": "sides",
+            "max_width": 1100,
+            "corner_styling": "soft",
+            "quote_marks_style": "serif",
+            "card_color": "#f9f9f9",
+            "stars_and_quote_marks_color": "#ffc107",
+            "text_color": "#444444",
+            "arrows_color": "#1565c0",
+            "show_border": false,
+            "border_color": "#108474",
+            "show_drop_shadow": true,
+            "transition_speed": 5,
+            "header_text": "🚀 Experiencias reales en cada pedido",
+            "show_average_rating": false
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_testimonials_carousel_GGzUrE"
+      ],
+      "custom_css": [
+        ".jdgm-title {font-family: \"Bangers\", cursive; font-weight: 400; letter-spacing: 0.2rem;}",
+        ".jdgm-card-content {font-family: \"Big Shoulders\", sans-serif; font-weight: 600; letter-spacing: 0.2rem;}",
+        ".jdgm-product-name {color: #1565c0 !important; font-weight: 600 !important; font-size: 14px !important; text-decoration: none !important;}",
+        ".jdgm-product-name a {color: #1565c0 !important;}",
+        ".jdgm-product-name a:hover {color: #1565c0 !important; text-decoration: underline !important;}"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "video_8EdBDG",
+    "slideshow_UqqMtX",
+    "rich_text_fcQq4H",
+    "marquee_section_pxbetN",
+    "featured_collection_KmryAC",
+    "featured_product_dGcDKN",
+    "video_T64BXH",
+    "featured_product_GDYDAG",
+    "featured_collection_9VMPkD",
+    "featured_product_CHCHjd",
+    "featured_collection_PTFP78",
+    "collection_list_pdjeNk",
+    "17765442791fd64c58"
+  ]
+}

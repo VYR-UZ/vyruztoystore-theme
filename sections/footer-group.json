@@ -1,0 +1,61 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "link_list_FjjxHH": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Ayuda",
+            "menu": "footer-1"
+          }
+        },
+        "text_xbRByE": {
+          "type": "text",
+          "settings": {
+            "heading": "\"Grandes emociones, nuevas sorpresas\"",
+            "subtext": "<p><strong>Encontraras los juguetes que mas te emocionan y sorpresas de la nueva era.</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "link_list_FjjxHH",
+        "text_xbRByE"
+      ],
+      "custom_css": [
+        ".footer-block__details-content,.footer-block__heading,.link--text {font-family: \"Bangers\", cursive; font-weight: 400; letter-spacing: 0.23rem; color: #ffffff;}",
+        ".list-social__item .icon {color: white;}",
+        ".footer__copyright {font-family: \"Big Shoulders\", sans-serif; font-weight: 500; letter-spacing: 0.2rem; color: #ffffff;}",
+        ".copyright__content a:hover {color: #ffffff;}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "newsletter_enable": true,
+        "newsletter_heading": "La Fuerza está en tu Inbox: Suscríbete y sé el primero en descubrir los nuevos lanzamientos de Pokémon, Marvel, Star Wars.",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 56,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

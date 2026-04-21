@@ -1,0 +1,152 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_93nX3r": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"breadcrumb-wrapper\">\n  <nav class=\"breadcrumb\">\n    <a href=\"/\" class=\"breadcrumb-link\">Inicio</a>\n\n    {% assign collections_list = product.collections | slice: 0, 2 %}\n\n    {% for col in collections_list %}\n      &nbsp;/&nbsp;\n      <a href=\"{{ col.url }}\" class=\"breadcrumb-link\">{{ col.title }}</a>\n    {% endfor %}\n\n    &nbsp;/&nbsp;\n    <span class=\"breadcrumb-current\">{{ product.title }}</span>\n  </nav>\n</div>\n\n<style>\n.breadcrumb-wrapper {\n  width: 100%;\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 10px 15px;\n}\n\n.breadcrumb {\n  font-family: 'Bangers', cursive;\n  padding: 10px 20px;\n  border: 4px solid #000;\n  background: linear-gradient(45deg, #1565c0, #42a5f5);\n  box-shadow: 4px 4px 0 #000;\n  font-size: 1.2rem;\n  color: #fff;\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: flex-start;\n  gap: 5px;\n  border-radius: 8px;\n  line-height: 1.2;\n}\n\n.breadcrumb-link {\n  color: #ffeb3b;\n  text-decoration: none;\n  padding: 2px 6px;\n  white-space: nowrap;\n}\n\n.breadcrumb-link:hover {\n  color: #fff59d;\n  background: rgba(0, 0, 0, 0.15);\n  text-decoration: underline;\n}\n\n.breadcrumb-current {\n  color: #fff;\n  white-space: nowrap;\n}\n\n/* Mobile optimizado */\n@media (max-width: 600px) {\n  .breadcrumb {\n    font-size: 1.1rem;\n    padding: 6px 10px;\n word-wrap: break-word;\n  word-break: break-word;\n    flex-wrap: wrap;\nwhite-space: normal;\n  overflow-wrap: anywhere;\n    gap: 4px;\n    line-height: 1.4;\n  }\n\n  .breadcrumb-wrapper {\n    padding: 8px 10px;\n  }\n\n  .breadcrumb-link,\n  .breadcrumb-current {\n  padding: 1px 4px;\n  white-space: normal;\n  overflow-wrap: anywhere;\n  word-break: break-word;\n  max-width: 100%;\n  display: inline-block;\n  }\n}\n\n.price--sold-out .price__badge-sold-out{\n    display: none !important; \n}\n\n</style>",
+        "color_scheme": "",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "judge_me_reviews_preview_badge_QXEjxY": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "kueski_pay_widget_4KawCh": {
+          "type": "shopify://apps/kueski-pay/blocks/widget/7d6d94e0-6ce7-439c-b75d-704e092d3cb9",
+          "settings": {
+            "font_size": "14",
+            "text_align": "left",
+            "color_scheme": "black"
+          }
+        },
+        "stock_indicator_GDmBWH": {
+          "type": "stock_indicator",
+          "settings": {
+            "green_threshold": 4,
+            "yellow_threshold": 2,
+            "msg_green": "Disponible — ¡Listo para enviar! 🚀",
+            "msg_yellow": "¡Últimas STOCK piezas! No lo dejes escapar ⚡",
+            "msg_red": "Agotado — ya no volverá ☠️",
+            "msg_blue": "¡Muy pronto! Este producto está por llegar 🛬"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share_VHkUGR": {
+          "type": "share",
+          "settings": {
+            "share_label": "Compartir"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_QXEjxY",
+        "title",
+        "price",
+        "kueski_pay_widget_4KawCh",
+        "stock_indicator_GDmBWH",
+        "variant_picker",
+        "buy_buttons",
+        "description",
+        "share_VHkUGR"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "1742184977db80553c": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_9XWEgz": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_9XWEgz"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Completa tu colección",
+        "heading_size": "h1",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "padding_top": 8,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_93nX3r",
+    "main",
+    "1742184977db80553c",
+    "related-products"
+  ]
+}

@@ -1,0 +1,170 @@
+{% comment %}
+  WhatsApp Floating Button - vyruztoystore versión
+  Autor: vyruz
+{% endcomment %}
+
+<section id="whatsapp-floating">
+  <a href="https://wa.me/{{ section.settings.phone_number | replace: ' ', '' }}?text={{ section.settings.default_message | url_encode }}"
+     class="whatsapp-chat"
+     target="_blank"
+     aria-label="Chat en WhatsApp">
+     <img src="{{ section.settings.icon | default: 'https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png' }}" 
+          alt="WhatsApp Chat" />
+     <span class="pulse-ring"></span>
+  </a>
+
+  <style>
+    .whatsapp-chat {
+      position: fixed;
+      bottom: {{ section.settings.bottom_position }}px;
+      right: {{ section.settings.right_position }}px;
+      z-index: 9999;
+      background-color: {{ section.settings.bg_color }};
+      border-radius: 50%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      padding: {{ section.settings.padding }}px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: visible;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.6s ease;
+    }
+    .whatsapp-chat img {
+      width: {{ section.settings.icon_size }}px;
+      height: {{ section.settings.icon_size }}px;
+      z-index: 2;
+    }
+
+    /* Pulso animado */
+    .pulse-ring {
+      position: absolute;
+      width: {{ section.settings.icon_size | plus: 40 }}px;
+      height: {{ section.settings.icon_size | plus: 40 }}px;
+      border: 2px solid {{ section.settings.bg_color }};
+      border-radius: 50%;
+      z-index: 1;
+      opacity: 0.6;
+      animation: pulse 2.2s infinite ease-out;
+      background: radial-gradient(circle, {{ section.settings.bg_color }}33 0%, transparent 70%);
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(0.9);
+        opacity: 0.8;
+      }
+      50% {
+        transform: scale(1.4);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1.8);
+        opacity: 0;
+      }
+    }
+
+    /* Hover con brillo/energía */
+    .whatsapp-chat:hover {
+      transform: scale(1.2);
+      
+    }
+    @media (max-width: 768px) {
+      .whatsapp-chat {
+        bottom: {{ section.settings.bottom_position_mobile }}px;
+        right: {{ section.settings.right_position_mobile }}px;
+      }
+    }
+  </style>
+</section>
+
+{% schema %}
+{
+  "name": "Botón WhatsApp Flotante",
+  "settings": [
+    {
+      "type": "text",
+      "id": "phone_number",
+      "label": "Número de WhatsApp",
+      "default": "5215619858580",
+      "info": "Formato: 521XXXXXXXXXX (sin + ni espacios)"
+    },
+    {
+      "type": "text",
+      "id": "default_message",
+      "label": "Mensaje predeterminado",
+      "default": "Hola, quiero más información sobre todas las colecciones."
+    },
+    {
+      "type": "image_picker",
+      "id": "icon",
+      "label": "Icono personalizado (opcional)"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Color del botón",
+      "default": "#25D366"
+    },
+    {
+      "type": "range",
+      "id": "icon_size",
+      "label": "Tamaño del ícono (px)",
+      "min": 20,
+      "max": 80,
+      "step": 2,
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding",
+      "label": "Padding del botón (px)",
+      "min": 4,
+      "max": 20,
+      "step": 1,
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "bottom_position",
+      "label": "Distancia desde abajo (px)",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "right_position",
+      "label": "Distancia desde la derecha (px)",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "bottom_position_mobile",
+      "label": "Distancia desde abajo (móvil)",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "right_position_mobile",
+      "label": "Distancia desde la derecha (móvil)",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "default": 15
+    }
+  ],
+  "presets": [
+    {
+      "name": "Botón WhatsApp Flotante",
+      "category": "Social"
+    }
+  ]
+}
+{% endschema %}

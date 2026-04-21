@@ -1,0 +1,154 @@
+<div class="marquee-container">
+  <div class="marquee-wrapper">
+    <div class="marquee-content">
+      {% for i in (1..2) %}
+        {% if section.settings.image_1 %}
+          <img src="{{ section.settings.image_1 | img_url: 'medium' }}" alt="Image 1">
+        {% endif %}
+           <span class="marquee-text big-shoulders">{{ section.settings.marquee_text }}</span>
+        {% if section.settings.image_2 %}
+          <img src="{{ section.settings.image_2 | img_url: 'medium' }}" alt="Image 2">
+        {% endif %}
+           <span class="marquee-text big-shoulders">{{ section.settings.marquee_text_2 }}</span>
+        {% if section.settings.image_3 %}
+          <img src="{{ section.settings.image_3 | img_url: 'medium' }}" alt="Image 3">
+        {% endif %}
+          <span class="marquee-text big-shoulders">{{ section.settings.marquee_text_3 }}</span>  
+        {% if section.settings.image_4 %}
+          <img src="{{ section.settings.image_4 | img_url: 'medium' }}" alt="Image 4">
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<style>
+  .marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background-color: {{ section.settings.bg_color }};
+    padding: 15px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    position: relative;
+  }
+
+.marquee-wrapper {
+    display: flex;
+    width: 200vw;
+    animation: marquee-scroll {{ section.settings.speed }}s linear infinite;
+  }
+  
+  .marquee-content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    white-space: nowrap;
+  }
+
+  .marquee-text {
+    color: {{ section.settings.text_color }};
+    font-size: {{ section.settings.font_size }}px;
+    font-weight: bold;
+  }
+
+  .marquee-content img {
+    height: 80px;
+    width: auto;
+    max-height: 80px;
+    object-fit: contain;
+  }
+
+  @keyframes marquee-scroll {
+    from { transform: translateX(0vw); }
+    to { transform: translateX(-100%); }
+  }
+</style>
+
+{% schema %}
+  {
+    "name": "Advanced Marquee Section",
+    "tag": "section",
+    "class": "marquee-section",
+    "disabled_on": {
+      "groups": ["header", "footer"]
+    },
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "image_1",
+        "label": "First Image"
+      },
+      {
+        "type": "textarea",
+        "id": "marquee_text",
+        "label": "Scrolling Text",
+        "default": "🔥 ¡Ha vuelto! 🕷️ vyruztoystore 👾 🔥"
+      },
+      {
+        "type": "image_picker",
+        "id": "image_2",
+        "label": "Second Image"
+      },
+      {
+        "type": "textarea",
+        "id": "marquee_text_2",
+        "label": "Scrolling Text 2",
+        "default": "🔥 Nuevas colecciones disponibles ahora.🔥"
+      },
+      {
+        "type": "image_picker",
+        "id": "image_3",
+        "label": "Third Image"
+      },
+      {
+        "type": "textarea",
+        "id": "marquee_text_3",
+        "label": "Scrolling Text 3",
+        "default": "🎉 Ofertas exclusivas por tiempo limitado. 🎉"
+      },
+      {
+        "type": "image_picker",
+        "id": "image_4",
+        "label": "fourth Image"
+      },
+      {
+        "type": "color",
+        "id": "bg_color",
+        "label": "Background Color",
+        "default": "#f8f8f8"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text Color",
+        "default": "#000000"
+      },
+      {
+        "type": "range",
+        "id": "speed",
+        "label": "Scroll Speed",
+        "min": 5,
+        "max": 50,
+        "default": 20,
+        "unit": "s"
+      },
+      {
+        "type": "range",
+        "id": "font_size",
+        "label": "Font Size",
+        "min": 14,
+        "max": 50,
+        "default": 24,
+        "unit": "px"
+      },
+    ],
+      "presets": [
+        {
+          "name": "Advanced Marquee Section"
+        }
+    ]
+}
+{% endschema %}
