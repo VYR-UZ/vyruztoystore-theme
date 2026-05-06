@@ -41,6 +41,13 @@
             "color_scheme": "black"
           }
         },
+        "mercado_pago_banner_tooltips_credits_mJReXK": {
+          "type": "shopify://apps/mercado-pago-banner/blocks/tooltips_credits/3f05369b-cc5d-42f7-86b9-0bdc7b2d0f95",
+          "settings": {
+            "background": "transparent",
+            "content": "option1"
+          }
+        },
         "stock_indicator_GDmBWH": {
           "type": "stock_indicator",
           "settings": {
@@ -82,6 +89,7 @@
         "title",
         "price",
         "kueski_pay_widget_4KawCh",
+        "mercado_pago_banner_tooltips_credits_mJReXK",
         "stock_indicator_GDmBWH",
         "variant_picker",
         "buy_buttons",
