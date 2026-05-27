@@ -14,18 +14,17 @@
     "announcement_bar_akpARF": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement_6y7znT": {
+          "type": "announcement",
+          "settings": {
+            "text": "👑-10% EN TODA LA TIENDA ONLINE | HASTA EL 03 DE JUNIO👑",
+            "link": ""
+          }
+        },
         "announcement_78LmQL": {
           "type": "announcement",
           "settings": {
             "text": "🚀✨ Envío GRATIS desde $1,999 — Desata el poder de tu colección 🧩🔥",
-            "link": ""
-          }
-        },
-        "announcement_6y7znT": {
-          "type": "announcement",
-          "disabled": true,
-          "settings": {
-            "text": "👑-30% EN TODA LA SECCIÓN POKÉMON | 30° ANIVERSARIO . Del 27 Febrero al 02 Marzo👑",
             "link": ""
           }
         },
@@ -39,8 +38,8 @@
         }
       },
       "block_order": [
-        "announcement_78LmQL",
         "announcement_6y7znT",
+        "announcement_78LmQL",
         "announcement_BFcqJA"
       ],
       "custom_css": [
