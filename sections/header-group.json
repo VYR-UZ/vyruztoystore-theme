@@ -42,6 +42,7 @@
         "announcement_78LmQL",
         "announcement_BFcqJA"
       ],
+      "disabled": true,
       "custom_css": [
         ".announcement-bar__message {font-family: \"Big Shoulders\", sans-serif; font-weight: 500; letter-spacing: 0.2rem;}"
       ],
