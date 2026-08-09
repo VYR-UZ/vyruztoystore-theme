@@ -274,7 +274,7 @@
         "share_B6XmkT"
       ],
       "settings": {
-        "product": "pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary",
+        "product": "pokemon-tcg-first-partners-illustration-collection-series-2-30th-anniversary",
         "color_scheme": "scheme-5",
         "secondary_background": false,
         "media_size": "small",
@@ -552,6 +552,9 @@
             "show_sample_reviews": true,
             "reviews_selection": "product_reviews",
             "products": [],
+            "filter_pinned": false,
+            "filter_featured": false,
+            "filter_custom_tags": "",
             "star_rating": "3_to_5_star",
             "max_reviews": 6,
             "quote_marks_size": "small",
@@ -573,7 +576,8 @@
             "show_drop_shadow": true,
             "transition_speed": 5,
             "header_text": "🚀 Experiencias reales en cada pedido",
-            "show_average_rating": false
+            "show_average_rating": false,
+            "rating_display": "default"
           }
         }
       },
