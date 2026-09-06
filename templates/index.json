@@ -32,14 +32,13 @@
       "blocks": {
         "slide_6fDjLh": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/artereyesd_d813d909-4d2e-471e-8a4d-38a65bb4ca7d.jpg",
+            "image": "shopify://shop_images/banner30pokemon.jpg",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h2",
             "subheading": "",
-            "button_label": "DESCUENTO DEL 15%",
+            "button_label": "",
             "link": "",
             "button_style_secondary": false,
             "show_text_box": false,
