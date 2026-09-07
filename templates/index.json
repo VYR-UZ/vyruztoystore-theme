@@ -39,10 +39,10 @@
             "heading_size": "h2",
             "subheading": "",
             "button_label": "",
-            "link": "",
+            "link": "shopify://collections/pokemon-tcg-30th-celebration",
             "button_style_secondary": false,
             "show_text_box": false,
-            "box_align": "middle-center",
+            "box_align": "bottom-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-1"
@@ -201,7 +201,7 @@
       "settings": {
         "collection": "pokemon-tcg",
         "products_to_show": 10,
-        "title": "Pokémon TCG",
+        "title": "Pokémon TCG: 30 Aniversario🎉",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -273,7 +273,7 @@
         "share_B6XmkT"
       ],
       "settings": {
-        "product": "pokemon-tcg-first-partners-illustration-collection-series-2-30th-anniversary",
+        "product": "pokemon-tcg-30th-celebration-elite-trainer-box",
         "color_scheme": "scheme-5",
         "secondary_background": false,
         "media_size": "small",
