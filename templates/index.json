@@ -11,7 +11,6 @@
   "sections": {
     "video_8EdBDG": {
       "type": "video",
-      "disabled": true,
       "name": "t:sections.video.presets.name",
       "settings": {
         "heading": "Pokémon 30th Anniversary",
@@ -596,11 +595,11 @@
     }
   },
   "order": [
-    "video_8EdBDG",
     "slideshow_UqqMtX",
     "rich_text_fcQq4H",
     "marquee_section_pxbetN",
     "featured_collection_KmryAC",
+    "video_8EdBDG",
     "featured_product_dGcDKN",
     "video_T64BXH",
     "featured_product_GDYDAG",
