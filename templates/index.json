@@ -9,23 +9,6 @@
  */
 {
   "sections": {
-    "video_8EdBDG": {
-      "type": "video",
-      "name": "t:sections.video.presets.name",
-      "settings": {
-        "heading": "Pokémon 30th Anniversary",
-        "heading_size": "h1",
-        "enable_video_looping": true,
-        "video": "shopify://files/videos/YTDown.com_YouTube_Pokemon-30th-Anniversary-Special-Movie_Media_vYsxq0zstOs_002_720p.mp4",
-        "video_url": "",
-        "cover_image": "shopify://shop_images/Pokemon-1-1024x576-removebg-preview.png",
-        "description": "",
-        "full_width": false,
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "slideshow_UqqMtX": {
       "type": "slideshow",
       "blocks": {
@@ -219,6 +202,23 @@
         "quick_add": "standard",
         "columns_mobile": "1",
         "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_8EdBDG": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "Pokémon TCG: 30 Aniversario🎉",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "video": "shopify://files/videos/YTDown.com_YouTube_Pokemon-30th-Anniversary-Special-Movie_Media_vYsxq0zstOs_002_720p.mp4",
+        "video_url": "",
+        "cover_image": "shopify://shop_images/Pokemon-1-1024x576-removebg-preview.png",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
         "padding_top": 36,
         "padding_bottom": 36
       }
