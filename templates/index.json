@@ -12,6 +12,42 @@
     "slideshow_UqqMtX": {
       "type": "slideshow",
       "blocks": {
+        "slide_RRhHmK": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Cam-Buenfin-Promo-bancaria-1200x700-MP-Bigseller-Oct26.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "¡Proximamente!",
+            "link": "shopify://products/marvel-legends-series-doctor-doom-casco-premium",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "slide_aPiwVG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/BANNER03.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Elige en cuantas quincenas quieres pagar",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
         "slide_6fDjLh": {
           "type": "slide",
           "settings": {
@@ -48,24 +84,6 @@
             "color_scheme": "scheme-1"
           }
         },
-        "slide_aPiwVG": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/BANNER03.png",
-            "image_overlay_opacity": 0,
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "Elige en cuantas quincenas quieres pagar",
-            "link": "",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "bottom-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-1"
-          }
-        },
         "slide_tg8LWB": {
           "type": "slide",
           "disabled": true,
@@ -84,33 +102,14 @@
             "text_alignment_mobile": "center",
             "color_scheme": ""
           }
-        },
-        "slide_RRhHmK": {
-          "type": "slide",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/doom.png",
-            "image_overlay_opacity": 0,
-            "heading": "",
-            "heading_size": "h2",
-            "subheading": "",
-            "button_label": "¡Proximamente!",
-            "link": "shopify://products/marvel-legends-series-doctor-doom-casco-premium",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "bottom-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-1"
-          }
         }
       },
       "block_order": [
+        "slide_RRhHmK",
+        "slide_aPiwVG",
         "slide_6fDjLh",
         "slide_EiUC68",
-        "slide_aPiwVG",
-        "slide_tg8LWB",
-        "slide_RRhHmK"
+        "slide_tg8LWB"
       ],
       "settings": {
         "layout": "full_bleed",
