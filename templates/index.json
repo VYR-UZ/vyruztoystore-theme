@@ -14,14 +14,13 @@
       "blocks": {
         "slide_RRhHmK": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Cam-Buenfin-Promo-bancaria-1200x700-MP-Bigseller-Oct26.png",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h2",
             "subheading": "",
-            "button_label": "¡Proximamente!",
+            "button_label": "CUPON:  BFINMP",
             "link": "shopify://products/marvel-legends-series-doctor-doom-casco-premium",
             "button_style_secondary": false,
             "show_text_box": false,
