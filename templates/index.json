@@ -14,6 +14,7 @@
       "blocks": {
         "slide_RRhHmK": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Cam-Buenfin-Promo-bancaria-1200x700-MP-Bigseller-Oct26.png",
             "image_overlay_opacity": 0,
