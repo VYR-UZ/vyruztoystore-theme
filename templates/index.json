@@ -14,6 +14,7 @@
       "blocks": {
         "slide_RRhHmK": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Cam-Buenfin-Promo-bancaria-1200x700-MP-Bigseller-Oct26.png",
             "image_overlay_opacity": 0,
@@ -21,24 +22,6 @@
             "heading_size": "h2",
             "subheading": "",
             "button_label": "CUPON:  BFINMP",
-            "link": "",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "bottom-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-1"
-          }
-        },
-        "slide_aPiwVG": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/BANNER03.png",
-            "image_overlay_opacity": 0,
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "Elige en cuantas quincenas quieres pagar",
             "link": "",
             "button_style_secondary": false,
             "show_text_box": false,
@@ -84,6 +67,24 @@
             "color_scheme": "scheme-1"
           }
         },
+        "slide_aPiwVG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/BANNER03.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Elige en cuantas quincenas quieres pagar",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
         "slide_tg8LWB": {
           "type": "slide",
           "disabled": true,
@@ -106,9 +107,9 @@
       },
       "block_order": [
         "slide_RRhHmK",
-        "slide_aPiwVG",
         "slide_6fDjLh",
         "slide_EiUC68",
+        "slide_aPiwVG",
         "slide_tg8LWB"
       ],
       "settings": {
@@ -207,6 +208,7 @@
     },
     "video_8EdBDG": {
       "type": "video",
+      "disabled": true,
       "name": "t:sections.video.presets.name",
       "settings": {
         "heading": "Pokémon TCG: 30 Aniversario🎉",
