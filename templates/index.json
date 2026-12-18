@@ -14,14 +14,13 @@
       "blocks": {
         "slide_RRhHmK": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Cam-Buenfin-Promo-bancaria-1200x700-MP-Bigseller-Oct26.png",
+            "image": "shopify://shop_images/Festival_de_Invierno__15_de_Descuento.png",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h2",
             "subheading": "",
-            "button_label": "CUPON:  BFINMP",
+            "button_label": "",
             "link": "",
             "button_style_secondary": false,
             "show_text_box": false,
@@ -117,7 +116,7 @@
         "slide_height": "adapt_image",
         "slider_visual": "dots",
         "auto_rotate": true,
-        "change_slides_speed": 5,
+        "change_slides_speed": 7,
         "image_behavior": "none",
         "show_text_below": true,
         "accessibility_info": ""
